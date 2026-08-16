@@ -755,6 +755,10 @@ input[type="number"] {
   display: block;
 }
 
+.inline-block {
+  display: inline-block;
+}
+
 .inline {
   display: inline;
 }
@@ -1295,10 +1299,6 @@ input[type="number"] {
 
 .hover\:h-12:hover {
   height: 3rem;
-}
-
-.hover\:h-16:hover {
-  height: 4rem;
 }
 
 .hover\:w-12:hover {
