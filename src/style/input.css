@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  html {
+  scroll-behavior: smooth;
+}
+    input[type="number"] {
+      -webkit-appearance: none;
+      -moz-appearance: textfield;
+      -moz-appearance: textfield;
+    }  
+    .animate-form-in {
+        animation: animation-form-in 0.5s ease;
+        
+    }
+    .animate-form-out {       
+        animation: animation-form-out 0.5s ease;
+    }
+
+    .animate-element-up-in {
+        animation: animation-element-up-in 0.5s ease;
+    }
+    .animate-element-down-in {
+        animation: animation-element-down-in 0.5s ease;
+    }
+    .animate-element-up-out {
+        animation: animation-element-up-out 0.5s ease;
+    }
+    .animate-element-down-out {
+        animation: animation-element-down-out 0.5s ease;
+    }
+
+    @keyframes animation-element-up-in {
+      from {
+        opacity: 0;
+        transform: translateY(2rem);
+      } to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes animation-element-down-in {
+      from {
+        opacity: 0;
+        transform: translateY(-2rem);
+      } to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+
+    @keyframes animation-element-up-out {
+      from {
+        opacity: 1;
+        transform: translateY(0rem);
+      } to {
+        transform: translateY(-2rem);
+        opacity: 0;
+      }
+    }
+
+    @keyframes animation-element-down-out {
+      from {
+        opacity: 1;
+        transform: translateY(0rem);
+      } to {
+        transform: translateY(2rem);
+        opacity: 0;
+      }
+    }
+
+    @keyframes animation-form-in {
+        from {
+          opacity: 0;
+          transform: translateY(40px) scale(1.1 , 1.1);
+        }
+        to {
+          transform: translateY(0px);
+          opacity: 1;
+        }
+    }
+    @keyframes animation-form-out {
+        from {
+          transform: translateY(0px);
+          opacity: 1;
+        } to {
+          opacity: 0;
+          transform: translateY(40px) scale(1.1 , 1.1);
+        }
+    }
+}
