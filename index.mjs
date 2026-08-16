@@ -1,10 +1,14 @@
 import process from 'node:process'
+import path from 'node:path'
+
+
 
 import express from 'express';
 
 const app = express();
 const PORT = 3000;
 const relativePath = process.cwd()
+const srcPath = path.resolve(process.cwd(), "src");
 
 const optionStatic = {
   dotfiles : "ignore",
@@ -14,7 +18,7 @@ const optionStatic = {
 app.set('view engine' , 'ejs');
 app.set('views' , `${relativePath}/src/pages`);
 
-app.use(express.static("./src" , optionStatic));
+app.use(express.static(srcPath , optionStatic));
 
 app.get('/', (req, res) => {
   res.render('home.ejs');
